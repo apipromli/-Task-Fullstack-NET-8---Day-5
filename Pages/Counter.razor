@@ -1,0 +1,21 @@
+﻿@using BlazorClientApp.Shared
+@* @using BlazorClientApp.Components *@
+@page "/counter"
+
+<PageTitle>Counter</PageTitle>
+
+<h1>Counter</h1>
+
+<p role="status">Current count: @currentCount</p>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+<CounterDisplay CurrentCount="@currentCount" />@*Menggunakan komponen CounterDisplay dan mengoper currentCount sebagai parameter*@
+
+@code {
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+}
